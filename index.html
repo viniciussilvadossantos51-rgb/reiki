@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patrícia - Terapeuta Holística</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #1a001f;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #3d0066, #7e00b3);
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header img {
+      max-width: 200px;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #d4af37;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #f2e6ff;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #d4af37;
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .sobre, .beneficios, .agendamento {
+      background-color: #2a0033;
+      border-radius: 15px;
+      margin: 30px auto;
+      max-width: 800px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(212,175,55,0.2);
+    }
+
+    .beneficios ul {
+      list-style: none;
+      padding: 0;
+      text-align: left;
+      display: inline-block;
+    }
+
+    .beneficios li {
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .agendamento form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .agendamento input, .agendamento textarea {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+      outline: none;
+    }
+
+    .agendamento button {
+      background-color: #d4af37;
+      color: #1a001f;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      padding: 12px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .agendamento button:hover {
+      background-color: #f2d675;
+    }
+
+    footer {
+      background-color: #14001a;
+      text-align: center;
+      padding: 30px 10px;
+      color: #c9a63c;
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      z-index: 1000;
+      transition: transform 0.3s;
+    }
+
+    .whatsapp:hover {
+      transform: scale(1.1);
+    }
+
+    img.beneficios-img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-top: 20px;
+      box-shadow: 0 0 15px rgba(212,175,55,0.3);
+    }
+
+    .success-message {
+      display: none;
+      background-color: #4CAF50;
+      color: white;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 20px;
+      text-align: center;
+      font-weight: bold;
+      animation: fadeIn 0.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="img.jpg/Captura de tela 2025-11-09 151645.png" alt="Logo Patrícia Terapeuta Holística">
+    <h1>Pátricia</h1>
+    <p>Terapeuta Holística</p>
+  </header>
+
+  <section class="sobre">
+    <h2>O que é Reiki</h2>
+    <p>Reiki é uma técnica de energização realizada através da imposição das mãos.<br><br>
+    Cuidar de si também é um ato de amor.</p>
+  </section>
+
+  <section class="beneficios">
+    <h2>Benefícios do Reiki</h2>
+    <ul>
+      <li>Alívio de dores</li>
+      <li>Limpeza emocional</li>
+      <li>Desbloqueio de energia vital</li>
+      <li>Auxílio pós cirúrgico e quimioterapia</li>
+      <li>Alinhamento dos chakras</li>
+      <li>Melhora do sono e relaxamento</li>
+      <li>Redução do estresse e da ansiedade</li>
+      <li>Fortalecimento do sistema imunológico</li>
+      <li>Renova a sensação de alegria, amor e paz</li>
+    </ul>
+  </section>
+
+  <section class="agendamento">
+    <h2>Agende sua sessão</h2>
+    <p>Preencha o formulário abaixo para agendar uma sessão de Reiki com a Patrícia. 🌸</p>
+    <form id="agendamentoForm" action="https://formsubmit.co/patriciaaparecidadasilva25@gmail.com" method="POST">
+      <input type="text" name="nome" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu e-mail" required>
+      <input type="text" name="horario" placeholder="Horário desejado" required>
+      <textarea name="mensagem" rows="4" placeholder="Mensagem (opcional)"></textarea>
+      <button type="submit">Agendar Sessão</button>
+    </form>
+    <div id="successMessage" class="success-message">💜 Obrigada! Sua sessão foi agendada com sucesso. Entraremos em contato em breve! ✨</div>
+  </section>
+
+  <footer>
+    <p>✨ Patrícia - Terapeuta Holística ✨<br>
+    Atendimento com amor e energia positiva 💜</p>
+  </footer>
+
+  <a href="https://wa.me/5548999637267" class="whatsapp" target="_blank">💬</a>
+
+  <script>
+    const form = document.getElementById('agendamentoForm');
+    const successMessage = document.getElementById('successMessage');
+
+    form.addEventListener('submit', function(event) {
+      event.preventDefault();
+      const formData = new FormData(form);
+      fetch(form.action, {
+        method: 'POST',
+        body: formData,
+      }).then(() => {
+        form.reset();
+        successMessage.style.display = 'block';
+        setTimeout(() => successMessage.style.display = 'none', 5000);
+      }).catch(() => {
+        alert('Houve um erro ao enviar o formulário. Tente novamente.');
+      });
+    });
+  </script>
+
+</body>
+</html>
